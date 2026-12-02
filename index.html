@@ -1,0 +1,1472 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小豆腐vlog_小豆腐vlog官方视频_小豆腐vlog生活影像</title>
+<meta name="description" content="小豆腐vlog官方网站，记录一个人一只猫的日常影像，原创高清视频、创作者社区与企业内容生态，持续运营的生活影像品牌。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2f6fb'/%3E%3Ccircle cx='24' cy='27' r='6' fill='%232f4f74'/%3E%3Ccircle cx='40' cy='27' r='6' fill='%232f4f74'/%3E%3Cpath d='M20 40c0-6 5-9 12-9s12 3 12 9-5 7-12 7-12-1-12-7z' fill='%238aa6c4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1d2b3a;
+    --ink-soft:#44586d;
+    --muted:#6d8298;
+    --line:#dbe5ef;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --brand:#2f4f74;
+    --brand-2:#5b86b3;
+    --accent:#e08a3c;
+    --accent-soft:#fdf1e3;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,58,88,.08);
+    --maxw:1180px;
+    --head-h:112px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{margin:0;line-height:1.35;letter-spacing:.2px}
+  p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:2.4px;color:var(--brand-2);
+    text-transform:uppercase;font-weight:600;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--accent);border-radius:2px}
+  .section{padding:64px 0;scroll-margin-top:var(--head-h)}
+  .section--tight{padding:44px 0}
+  .sec-head{margin-bottom:30px;max-width:760px}
+  .sec-head h2{
+    font-size:clamp(24px,3vw,33px);margin-top:10px;color:var(--ink);font-weight:800;
+  }
+  .sec-head p{margin-top:12px;color:var(--ink-soft);font-size:15.5px}
+  .kicker-line{
+    display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px;
+  }
+  .muted{color:var(--muted)}
+  .tag{
+    display:inline-block;padding:3px 10px;border-radius:999px;
+    background:#eaf1f8;color:var(--brand);font-size:12.5px;font-weight:600;white-space:nowrap;
+  }
+  .tag--acc{background:var(--accent-soft);color:#a8641f}
+  .tag--line{background:transparent;border:1px solid var(--line);color:var(--ink-soft)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:999px;font-weight:600;font-size:14.5px;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    border:1px solid transparent;
+  }
+  .btn--primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,116,.22)}
+  .btn--primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,79,116,.3)}
+  .btn--ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn--ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+  .btn--acc{background:var(--accent);color:#fff}
+  .btn--acc:hover{transform:translateY(-2px)}
+
+  /* ===== 吸顶：公告条 + 页头 ===== */
+  .site-top{position:sticky;top:0;z-index:50}
+  .notice{
+    background:linear-gradient(90deg,#22394f,#2f4f74 55%,#3c6690);
+    color:#eaf2fa;font-size:13.5px;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:14px;min-height:42px;padding-top:8px;padding-bottom:8px;
+  }
+  .notice strong{color:#ffd8ab;font-weight:700;white-space:nowrap;letter-spacing:.5px}
+  .notice-track{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .notice a{text-decoration:underline;text-underline-offset:3px;color:#fff}
+  .notice-dot{width:6px;height:6px;border-radius:50%;background:#ffd8ab;flex:none;animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+  .header{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:.4px;flex:none}
+  .brand-mark{
+    width:38px;height:38px;border-radius:12px;flex:none;
+    background:radial-gradient(circle at 30% 25%,#8aa6c4,#2f4f74 75%);
+    display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800;
+  }
+  .brand small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:1.6px}
+  .nav{display:flex;gap:4px;margin-left:8px;flex:1;min-width:0}
+  .nav a{
+    padding:8px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);white-space:nowrap;
+    transition:background .16s ease,color .16s ease;
+  }
+  .nav a:hover{background:#eef4fa;color:var(--brand)}
+  .header-tools{display:flex;align-items:center;gap:10px;flex:none}
+  .search{
+    display:flex;align-items:center;gap:8px;background:#f0f5fa;border:1px solid var(--line);
+    border-radius:999px;padding:6px 8px 6px 14px;transition:border-color .16s ease,box-shadow .16s ease;
+  }
+  .search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,134,179,.16);background:#fff}
+  .search input{
+    border:0;background:transparent;outline:none;width:140px;font-size:14px;color:var(--ink);
+  }
+  .search input::placeholder{color:#96a8ba}
+  .search button{
+    background:var(--brand);color:#fff;border-radius:999px;padding:5px 13px;font-size:13px;
+  }
+  .burger{
+    display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;place-items:center;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+  }
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+  .mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+  .mobile-nav.open{display:block}
+  .mobile-nav ul{padding:10px 22px 18px;display:grid;gap:2px}
+  .mobile-nav a{display:block;padding:10px 4px;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink-soft)}
+
+  /* ===== 首屏：左文右侧大图 + 数据条（4:6） ===== */
+  .hero{padding:56px 0 62px;background:
+    radial-gradient(1100px 460px at 88% -12%,#e6f0fa 0%,rgba(246,249,252,0) 62%),
+    linear-gradient(180deg,#f9fbfe 0%,#f6f9fc 100%);
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:46px;align-items:center}
+  .hero h1{font-size:clamp(30px,4.4vw,46px);font-weight:800;letter-spacing:.5px;margin-top:16px}
+  .hero h1 em{font-style:normal;color:var(--brand-2)}
+  .hero .lede{margin-top:20px;font-size:16px;color:var(--ink-soft);max-width:520px}
+  .hero .intro{margin-top:16px;font-size:14.8px;color:var(--ink-soft);max-width:540px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;
+    border-top:1px solid var(--line);padding-top:22px;
+  }
+  .hero-stats .num{font-size:26px;font-weight:800;color:var(--brand);letter-spacing:.5px}
+  .hero-stats .lbl{font-size:12.8px;color:var(--muted);letter-spacing:.6px}
+  .hero-visual{position:relative}
+  .hero-visual .frame{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(31,58,88,.18);
+    border:1px solid #e2ecf6;background:#fff;
+  }
+  .hero-visual .frame svg{width:100%;height:auto;display:block}
+  .hero-chip{
+    position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:11px;
+  }
+  .hero-chip .dot{width:9px;height:9px;border-radius:50%;background:#4fa87a;box-shadow:0 0 0 4px rgba(79,168,122,.16);flex:none}
+  .hero-chip b{font-size:14px}
+  .hero-chip span{display:block;font-size:12px;color:var(--muted)}
+
+  /* ===== 通用卡片 ===== */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hoverable{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .hoverable:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(31,58,88,.14);border-color:#c9dcee}
+
+  /* 焦点内容 */
+  .feature{
+    display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;overflow:hidden;
+  }
+  .feature .thumb{position:relative;background:#e9f1f9;min-height:280px}
+  .feature .thumb svg{width:100%;height:100%;display:block}
+  .feature .body{padding:30px 32px;display:flex;flex-direction:column;justify-content:center}
+  .feature h3{font-size:23px;margin-top:12px;font-weight:800}
+  .feature p{margin-top:12px;color:var(--ink-soft);font-size:14.8px}
+  .meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:18px;font-size:13px;color:var(--muted)}
+  .actions-inline{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .mini-btn{
+    display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:13px;color:var(--ink-soft);
+    transition:all .16s ease;
+  }
+  .mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .mini-btn.on{background:var(--accent-soft);border-color:#efcfa8;color:#a8641f}
+
+  /* 视频列表（文字索引为主） */
+  .vlist{display:grid;gap:0;border-top:1px solid var(--line)}
+  .vitem{
+    display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:start;
+    padding:20px 4px;border-bottom:1px solid var(--line);transition:background .16s ease;
+  }
+  .vitem:hover{background:#f8fbfe}
+  .vitem .idx{font-size:13px;font-weight:800;color:var(--brand-2);letter-spacing:1px;padding-top:4px}
+  .vitem h3{font-size:16.5px;font-weight:700}
+  .vitem .desc{margin-top:6px;font-size:14px;color:var(--ink-soft)}
+  .vitem .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+  .vitem .stats{font-size:12.5px;color:var(--muted);white-space:nowrap;padding-top:4px}
+  .vitem .stats b{color:var(--ink-soft);font-weight:600}
+
+  /* 作者名录（单行作者名录） */
+  .authors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .author{padding:22px 20px;display:flex;flex-direction:column;gap:12px}
+  .author-top{display:flex;align-items:center;gap:12px}
+  .avatar{
+    width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;
+    font-weight:800;color:#fff;font-size:17px;letter-spacing:.5px;
+  }
+  .avatar.a1{background:radial-gradient(circle at 30% 25%,#7fb0e0,#2f4f74)}
+  .avatar.a2{background:radial-gradient(circle at 30% 25%,#f2b880,#d0762d)}
+  .avatar.a3{background:radial-gradient(circle at 30% 25%,#9ed2b4,#3f7d62)}
+  .avatar.a4{background:radial-gradient(circle at 30% 25%,#c9b3e6,#6b4c9a)}
+  .avatar.a5{background:radial-gradient(circle at 30% 25%,#efb0bf,#a64563)}
+  .avatar.a6{background:radial-gradient(circle at 30% 25%,#a9b9c8,#4b6376)}
+  .author h3{font-size:15.5px;font-weight:800}
+  .author .role{font-size:12.5px;color:var(--muted)}
+  .author .bio{font-size:13.6px;color:var(--ink-soft)}
+  .author .nums{display:flex;gap:14px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:11px}
+  .author .nums b{color:var(--brand);font-weight:700}
+
+  /* 评论 / 评价（双列短评） */
+  .quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .quote{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+  .quote .stars{color:var(--accent);font-size:13px;letter-spacing:2px}
+  .quote p{font-size:14.6px;color:var(--ink-soft)}
+  .who{display:flex;align-items:center;gap:10px;margin-top:auto;border-top:1px dashed var(--line);padding-top:12px}
+  .who .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:#fff;flex:none}
+  .who .nm{font-size:13.5px;font-weight:700}
+  .who .dt{font-size:11.8px;color:var(--muted)}
+
+  /* 专题 */
+  .topic{padding:24px;display:flex;flex-direction:column;gap:12px}
+  .topic h3{font-size:17.5px;font-weight:800}
+  .topic .status{font-size:12.5px;color:#3f7d62;font-weight:600}
+  .topic ul li{
+    font-size:13.8px;color:var(--ink-soft);padding:8px 0 8px 16px;position:relative;border-bottom:1px dashed var(--line);
+  }
+  .topic ul li:last-child{border-bottom:0}
+  .topic ul li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;border-radius:50%;background:var(--brand-2)}
+
+  /* 图文索引 */
+  .index-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+  .index-card .pic{aspect-ratio:16/9;background:#e9f1f9}
+  .index-card .pic svg{width:100%;height:100%;display:block}
+  .index-card .txt{padding:18px 20px 22px}
+  .index-card h3{font-size:16px;font-weight:700;margin-top:8px}
+  .index-card p{font-size:13.8px;color:var(--ink-soft);margin-top:8px}
+
+  /* 解析长文 */
+  .article-card{padding:34px 36px}
+  .article-card h2{font-size:clamp(23px,2.7vw,30px);font-weight:800}
+  .article-card h3{font-size:18px;font-weight:800;margin-top:26px;color:var(--brand)}
+  .article-card p{font-size:15px;color:var(--ink-soft);margin-top:12px}
+  .article-note{
+    margin-top:24px;background:#f3f8fd;border-left:3px solid var(--accent);border-radius:0 12px 12px 0;
+    padding:16px 20px;font-size:14px;color:var(--ink-soft);
+  }
+
+  /* FAQ */
+  .faq{display:grid;gap:12px}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 20px;
+    transition:border-color .16s ease,box-shadow .16s ease;
+  }
+  .faq details[open]{border-color:#c2d8ec;box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:19px;color:var(--brand-2);font-weight:400;transition:transform .2s ease}
+  .faq details[open] summary::after{content:"−"}
+  .faq p{font-size:14.2px;color:var(--ink-soft);margin-top:11px;border-top:1px dashed var(--line);padding-top:11px}
+
+  /* 动态 */
+  .news{border-left:2px solid var(--line);padding-left:0;display:grid;gap:0}
+  .news li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .news li:last-child{border-bottom:0}
+  .news time{font-size:12.8px;color:var(--muted);letter-spacing:.5px}
+  .news b{font-size:14.8px}
+  .news p{font-size:13.6px;color:var(--ink-soft);margin-top:4px}
+
+  /* 合作 */
+  .partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .partner{
+    padding:18px;border:1px dashed #cfdde9;border-radius:12px;background:#fbfdff;
+    font-size:14px;font-weight:700;color:var(--brand);display:flex;align-items:center;gap:10px;
+  }
+  .partner span{width:8px;height:8px;border-radius:2px;background:var(--accent);flex:none}
+
+  /* 投稿/联系 */
+  .cta-band{
+    background:linear-gradient(120deg,#22394f,#2f4f74 60%,#3c6690);
+    color:#eaf2fa;border-radius:20px;padding:38px 36px;
+    display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+  }
+  .cta-band h2{font-size:clamp(21px,2.6vw,27px);color:#fff;font-weight:800}
+  .cta-band p{font-size:14.4px;color:#c9dcee;margin-top:10px;max-width:620px}
+
+  /* 页脚 */
+  footer{background:#1d2b3a;color:#b9c9d8;margin-top:24px;padding:52px 0 0}
+  .foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:34px}
+  footer h4{color:#fff;font-size:14.5px;letter-spacing:1px;margin-bottom:14px;font-weight:700}
+  footer p, footer li{font-size:13.4px;line-height:2}
+  footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+  .foot-brand .brand-mark{width:36px;height:36px;border-radius:11px}
+  .foot-brand b{color:#fff;font-size:16.5px}
+  .foot-bottom{
+    margin-top:40px;border-top:1px solid #2e4155;padding:20px 0 26px;
+    display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:12.6px;color:#8499ad;
+  }
+
+  /* Toast / 弹窗 */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+    background:#1d2b3a;color:#fff;padding:11px 22px;border-radius:999px;font-size:13.6px;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+    box-shadow:0 14px 34px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,32,46,.55);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;padding:20px;z-index:300;
+  }
+  .modal-mask.open{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:28px 30px;
+    box-shadow:0 30px 80px rgba(0,0,0,.32);max-height:84vh;overflow:auto;
+  }
+  .modal h3{font-size:19px;font-weight:800}
+  .modal p{font-size:14.2px;color:var(--ink-soft);margin-top:12px}
+  .modal .close{float:right;font-size:22px;line-height:1;color:var(--muted);padding:2px 6px}
+  .modal label{display:block;font-size:13px;font-weight:700;margin-top:16px;color:var(--ink)}
+  .modal input,.modal textarea{
+    width:100%;margin-top:7px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;
+    font:inherit;font-size:14px;color:var(--ink);outline:none;background:#fbfdff;
+  }
+  .modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,134,179,.15)}
+  .modal .send{margin-top:20px;width:100%}
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;display:grid;place-items:center;font-size:17px;
+    box-shadow:0 12px 26px rgba(47,79,116,.34);opacity:0;pointer-events:none;
+    transition:opacity .22s ease,transform .22s ease;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  .to-top:hover{background:#24405f}
+  .search-feedback{
+    margin-top:12px;font-size:13.5px;color:var(--brand);background:#eef5fb;
+    border:1px solid #d5e6f4;border-radius:10px;padding:9px 14px;display:none;
+  }
+  .search-feedback.show{display:block}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .authors{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .nav{display:none}
+    .burger{display:grid}
+    .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:760px){
+    :root{--head-h:104px}
+    .search{display:none}
+    .section{padding:46px 0}
+    .feature{grid-template-columns:1fr}
+    .feature .thumb{min-height:0}
+    .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+    .quote-grid{grid-template-columns:1fr}
+    .authors{grid-template-columns:1fr}
+    .cta-band{grid-template-columns:1fr;padding:28px 24px}
+    .article-card{padding:26px 22px}
+    .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .hero-stats .num{font-size:21px}
+    .vitem{grid-template-columns:32px minmax(0,1fr);gap:10px}
+    .vitem .stats{grid-column:2;padding-top:2px}
+    .foot-grid{grid-template-columns:1fr;gap:24px}
+    .hero-chip{left:8px;bottom:10px;padding:9px 12px}
+    .news li{grid-template-columns:1fr;gap:4px}
+    .notice .wrap{font-size:12.5px}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="site-top">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <span class="notice-dot" aria-hidden="true"></span>
+      <strong>官方公告</strong>
+      <div class="notice-track">11月28日上线《一人一猫的冬季早餐》正片与4K高清下载包；第7期「冬日慢镜挑战」报名开启，投稿截止12月20日；创作者扶持计划第二轮新增18个名额。</div>
+      <a href="#news">查看更新日志 →</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="小豆腐vlog官方网站首页">
+        <span class="brand-mark" aria-hidden="true">豆</span>
+        <span>小豆腐vlog<small>OFFICIAL VIDEO</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">品牌介绍</a>
+        <a href="#videos">精品内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#voices">社区口碑</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">企业动态</a>
+      </nav>
+      <div class="header-tools">
+        <form class="search" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索视频 / 作者 / 专题" aria-label="站内搜索">
+          <button type="submit" id="searchBtn">搜索</button>
+        </form>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false"><span aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#videos">精品内容</a></li>
+        <li><a href="#topics">专题企划</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#voices">社区口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">企业动态</a></li>
+        <li><a href="#submit">投稿与合作</a></li>
+      </ul>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">小豆腐vlog 官方网站</span>
+        <h1>小豆腐vlog：一人一猫的<em>慢生活影像</em>官方门户</h1>
+        <p class="lede">这是小豆腐vlog品牌官网，也是我们持续运营的生活影像内容社区。我们用专业的高清镜头，记录一个人和一只叫「豆腐」的猫，在南方小城过普通日子里的真实细节。</p>
+        <p class="intro">作为深耕生活方式垂直领域的原创视频品牌，小豆腐vlog 成立于 2021 年，累计发布 420 余支正版高清短片。平台以「真实、温暖、陪伴」为核心，为创作者提供稳定的内容生态与成长路径，也为企业客户提供可信赖的品牌影像合作方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#videos">观看精品内容</a>
+          <a class="btn btn--ghost" href="#creators">认识创作者</a>
+          <button class="btn btn--acc" data-open="submitModal">我要投稿</button>
+        </div>
+        <div class="hero-stats" aria-label="品牌核心数据">
+          <div>
+            <div class="num">420+</div>
+            <div class="lbl">原创视频作品</div>
+          </div>
+          <div>
+            <div class="num">86.4万</div>
+            <div class="lbl">社区长期关注者</div>
+          </div>
+          <div>
+            <div class="num">4.9 / 5</div>
+            <div class="lbl">用户口碑评分</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <!-- 首屏主视觉：晨光厨房，人＋猫 -->
+          <svg viewBox="0 0 720 520" role="img" aria-label="小豆腐vlog首屏主视觉：清晨厨房窗边的早餐桌与橘色小猫豆腐">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#dbeaf8"/>
+                <stop offset="1" stop-color="#f6e7d6"/>
+              </linearGradient>
+              <linearGradient id="hTable" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#c9a37c"/>
+                <stop offset="1" stop-color="#a9815c"/>
+              </linearGradient>
+              <linearGradient id="hLight" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff6e6" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#fff6e6" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="520" fill="url(#hSky)"/>
+            <!-- 窗 -->
+            <rect x="392" y="58" width="272" height="212" rx="8" fill="#fdfefe" opacity=".85"/>
+            <rect x="392" y="58" width="272" height="212" rx="8" fill="none" stroke="#b9cddd" stroke-width="3"/>
+            <line x1="528" y1="58" x2="528" y2="270" stroke="#b9cddd" stroke-width="3"/>
+            <line x1="392" y1="164" x2="664" y2="164" stroke="#b9cddd" stroke-width="3"/>
+            <circle cx="470" cy="112" r="22" fill="#f6d9a8" opacity=".9"/>
+            <!-- 光斑 -->
+            <path d="M380 60 L660 60 L520 330 L250 330 Z" fill="url(#hLight)"/>
+            <!-- 远景桌面 -->
+            <rect x="0" y="330" width="720" height="190" fill="url(#hTable)"/>
+            <rect x="0" y="330" width="720" height="8" fill="#8a674a" opacity=".5"/>
+            <!-- 碗和早餐 -->
+            <ellipse cx="200" cy="392" rx="78" ry="24" fill="#e9eef4"/>
+            <path d="M122 392 q78 58 156 0 q-6 30 -78 30 q-72 0 -78 -30z" fill="#cfdae6"/>
+            <ellipse cx="200" cy="388" rx="58" ry="16" fill="#f2d8b0"/>
+            <circle cx="182" cy="384" r="9" fill="#fbf4e6"/>
+            <circle cx="212" cy="386" r="7" fill="#efc98e"/>
+            <!-- 咖啡杯 -->
+            <rect x="560" y="352" width="66" height="52" rx="9" fill="#fbfdfe" stroke="#b9cddd" stroke-width="3"/>
+            <path d="M626 366 q26 1 26 16 q0 15 -26 15" fill="none" stroke="#b9cddd" stroke-width="3"/>
+            <ellipse cx="593" cy="356" rx="27" ry="7" fill="#8a5a3a"/>
+            <path d="M582 344 q8 -16 0 -28 M600 344 q8 -16 0 -28" stroke="#c9d8e5" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- 小猫豆腐 -->
+            <g>
+              <ellipse cx="330" cy="404" rx="60" ry="42" fill="#f3a85c"/>
+              <ellipse cx="330" cy="426" rx="42" ry="22" fill="#fbe0c4"/>
+              <circle cx="306" cy="360" r="31" fill="#f3a85c"/>
+              <path d="M282 340 l-6 -30 l28 14z" fill="#f3a85c"/>
+              <path d="M330 340 l8 -30 l-28 12z" fill="#f3a85c"/>
+              <circle cx="296" cy="358" r="4.5" fill="#3a2a20"/>
+              <circle cx="318" cy="358" r="4.5" fill="#3a2a20"/>
+              <path d="M304 372 q4 4 8 0" stroke="#8a5a3a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+              <path d="M362 424 q34 -8 30 -46" stroke="#f3a85c" stroke-width="13" fill="none" stroke-linecap="round"/>
+              <rect x="252" y="436" width="34" height="12" rx="6" fill="#fbe0c4"/>
+              <rect x="300" y="440" width="34" height="12" rx="6" fill="#fbe0c4"/>
+            </g>
+            <!-- 笔记本与笔 -->
+            <g transform="rotate(-8 120 456)">
+              <rect x="60" y="430" width="118" height="66" rx="6" fill="#fdfefe" stroke="#c3d4e2" stroke-width="3"/>
+              <line x1="76" y1="452" x2="160" y2="452" stroke="#d9e5ef" stroke-width="3"/>
+              <line x1="76" y1="466" x2="144" y2="466" stroke="#d9e5ef" stroke-width="3"/>
+              <line x1="76" y1="480" x2="132" y2="480" stroke="#d9e5ef" stroke-width="3"/>
+            </g>
+            <!-- 播放标记 -->
+            <g transform="translate(76 96)">
+              <circle cx="0" cy="0" r="30" fill="#ffffff" opacity=".9"/>
+              <path d="M-9 -13 L17 0 L-9 13 Z" fill="#2f4f74"/>
+            </g>
+            <text x="76" y="176" font-size="15" fill="#3c5a78" font-family="sans-serif" letter-spacing="2">EP.86 / 冬晨</text>
+          </svg>
+        </div>
+        <div class="hero-chip">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <b>本周正片已上线</b>
+            <span>4K 高清 · 正版首发</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌介绍 ===== -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the brand</span>
+        <h2>关于小豆腐vlog官方网站</h2>
+        <p>一个由创作者自己运营的生活方式视频品牌，从一支手机拍的阳台种菜视频开始，五年里长成了一个保留真实质感的原创内容社区。</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="card article-card" style="padding:30px 32px">
+          <h3 style="margin-top:0">企业简介</h3>
+          <p>小豆腐vlog 是一家专注于生活影像内容的原创视频品牌与企业内容机构，以创作者「阿豆」和橘猫「豆腐」为核心出镜，长期记录南方小城的日常饮食、家居改造、手作与短途出行。团队目前由内容、剪辑、社群与商务四个小组构成，全职 11 人。我们坚持所有内容正版首发、高清呈现，与社区创作者共同维护一个温暖、包容、值得信赖的影像内容生态。品牌的使命是把普通日子的细节拍得有分量，让观众在被看见的瞬间，获得一点点继续生活的力量。</p>
+          <div class="meta-row">
+            <span class="tag tag--acc">品牌定位：生活影像官方门户</span>
+            <span class="tag">成立：2021 年</span>
+            <span class="tag">持续运营中</span>
+          </div>
+        </div>
+
+        <div class="grid" style="gap:16px">
+          <div class="card hoverable" style="padding:22px 24px">
+            <h3 style="font-size:16.5px">我们坚守的三条底线</h3>
+            <p style="margin-top:10px;font-size:14.4px;color:var(--ink-soft)">第一，所有视频原创实拍，不外采、不搬运；第二，广告与内容明确区分，合作必定标注；第三，社区评论由真人维护，不设自动刷屏。这三条从品牌建立第一天起写进内容手册，至今没有例外。</p>
+          </div>
+          <div class="card hoverable" style="padding:22px 24px">
+            <h3 style="font-size:16.5px">内容生态与合作方式</h3>
+            <p style="margin-top:10px;font-size:14.4px;color:var(--ink-soft)">品牌为家居、厨具、宠物食品与地方文旅企业提供品牌短片、系列栏目冠名与创作者共创，同时开放投稿通道，让社区里会拍的人得到高清素材授权、剪辑指导与分成渠道。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 精品内容：焦点 + 视频列表 ===== -->
+  <section class="section section--tight" id="videos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head kicker-line" style="margin-bottom:26px">
+        <div>
+          <span class="eyebrow">Featured content</span>
+          <h2>精品内容：小豆腐vlog 本周焦点</h2>
+        </div>
+        <span class="tag tag--line">每周五 20:00 官方发布</span>
+      </div>
+
+      <div class="card feature hoverable" style="margin-bottom:26px">
+        <div class="thumb">
+          <svg viewBox="0 0 560 420" role="img" aria-label="焦点视频封面：冬日上午的木质餐桌上摆着热粥、小菜与一只伸爪的橘猫">
+            <defs>
+              <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f4e6d3"/>
+                <stop offset="1" stop-color="#e3d0b6"/>
+              </linearGradient>
+            </defs>
+            <rect width="560" height="420" fill="url(#f1)"/>
+            <rect y="250" width="560" height="170" fill="#c19972"/>
+            <rect y="250" width="560" height="6" fill="#8d674a" opacity=".55"/>
+            <ellipse cx="182" cy="300" rx="82" ry="26" fill="#f7fbfe"/>
+            <path d="M100 300 q82 60 164 0 q-8 32 -82 32 q-74 0 -82 -32z" fill="#e2ecf4"/>
+            <ellipse cx="182" cy="296" rx="60" ry="17" fill="#f0d7b2"/>
+            <circle cx="168" cy="292" r="8" fill="#fdf8ee"/>
+            <circle cx="196" cy="294" r="6" fill="#edc48c"/>
+            <rect x="356" y="266" width="94" height="66" rx="10" fill="#fdfefe" stroke="#c9d9e6" stroke-width="3"/>
+            <ellipse cx="403" cy="270" rx="34" ry="8" fill="#a97a4f"/>
+            <g>
+              <ellipse cx="268" cy="222" rx="56" ry="36" fill="#eda056"/>
+              <circle cx="230" cy="188" r="27" fill="#eda056"/>
+              <path d="M210 168 l-4 -26 l24 12z" fill="#eda056"/>
+              <path d="M250 168 l6 -26 l-24 12z" fill="#eda056"/>
+              <circle cx="222" cy="186" r="4" fill="#3a2a20"/>
+              <circle cx="241" cy="186" r="4" fill="#3a2a20"/>
+              <path d="M228 198 q5 4 10 0" stroke="#8a5a3a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M316 240 q28 -6 24 -38" stroke="#eda056" stroke-width="11" fill="none" stroke-linecap="round"/>
+            </g>
+            <circle cx="486" cy="86" r="34" fill="#fff" opacity=".82"/>
+            <path d="M476 70 L500 86 L476 102 Z" fill="#2f4f74"/>
+            <text x="40" y="60" font-size="15" fill="#6b533b" letter-spacing="3" font-family="sans-serif">WINTER EP.86</text>
+          </svg>
+        </div>
+        <div class="body">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+            <span class="tag tag--acc">本周重点</span>
+            <span class="tag">日常记录</span>
+            <span class="tag">美食烹饪</span>
+          </div>
+          <h3>一人一猫的冬季早餐：粥煮好了，豆腐也醒了</h3>
+          <p>这期把镜头收得很近。清晨六点半的自然光、砂锅里第一次冒泡的声音、豆腐从纸箱里出来踩到木地板的软响。我们拍下了从洗米到吃完的近四十分钟，保留了两处失误：粥糊了底、猫把勺子弄掉在地上。它们没有被剪掉，因为生活的质地恰好就在这些没有被安排的地方。</p>
+          <div class="meta-row">
+            <span>作者：阿豆</span>
+            <span>时长 18:42</span>
+            <span>4K 高清</span>
+            <span>·</span>
+            <span id="fView">播放 12.8万</span>
+            <span>点赞 <b id="fLike">9,436</b></span>
+          </div>
+          <div class="actions-inline">
+            <button class="mini-btn" data-like="fLike" data-base="9436">♡ 点赞</button>
+            <button class="mini-btn" data-fav="fav1" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" data-copy="小豆腐vlog《一人一猫的冬季早餐》正片">⧉ 复制链接</button>
+            <button class="mini-btn" data-open="commentModal">💬 写评论</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vlist">
+        <article class="vitem">
+          <div class="idx">02</div>
+          <div>
+            <h3>阳台改造第三年：两平米里种下的十二种香草</h3>
+            <p class="desc">从最初的三盆薄荷到现在的香草角，记录土壤、光照与失败经验。附完整清单与浇水节奏表，适合新手直接抄作业。</p>
+            <div class="tags"><span class="tag">家居收纳</span><span class="tag--line tag">实用技巧</span><span class="muted" style="font-size:12.5px">阿豆 · 24:10 · 播放 8.6万 · 点赞 <b class="likeNum" data-base="6218">6,218</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-like="l2" data-base="6218">♡ 点赞</button></div>
+        </article>
+
+        <article class="vitem">
+          <div class="idx">03</div>
+          <div>
+            <h3>豆腐的一天：把一只猫的作息拍成时间轴</h3>
+            <p class="desc">凌晨三点巡屋、早餐后在窗台晒四十分钟、午后蹲在洗碗池边看水。用固定机位拼出一只猫完整的二十四小时。</p>
+            <div class="tags"><span class="tag">萌宠日常</span><span class="tag--line tag">治愈影像</span><span class="muted" style="font-size:12.5px">阿豆 · 11:05 · 播放 15.2万 · 点赞 <b>11,204</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-fav="fav3">☆ 收藏</button></div>
+        </article>
+
+        <article class="vitem">
+          <div class="idx">04</div>
+          <div>
+            <h3>老城区菜市场半日：跟着卖豆腐的阿姨走完整条街</h3>
+            <p class="desc">在地文化纪录短片。六点开市，穿过水产区、熟食摊和修鞋铺，听三段关于这条街的老故事，全片只用环境声。</p>
+            <div class="tags"><span class="tag">城市探索</span><span class="tag--line tag">在地文化</span><span class="muted" style="font-size:12.5px">阿豆 · 31:48 · 播放 6.9万 · 点赞 <b>4,377</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-copy="小豆腐vlog《老城区菜市场半日》">⧉ 复制链接</button></div>
+        </article>
+
+        <article class="vitem">
+          <div class="idx">05</div>
+          <div>
+            <h3>我们怎么做一支视频：从选题表到最终导出的九个步骤</h3>
+            <p class="desc">创作幕后干货。公开拍摄清单模板、补光方案与配乐选择逻辑，也讲了三次全部重拍的教训。</p>
+            <div class="tags"><span class="tag">创作幕后</span><span class="tag--line tag">教程干货</span><span class="muted" style="font-size:12.5px">小豆腐内容组 · 27:33 · 播放 5.4万 · 点赞 <b>3,982</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-like="l5" data-base="3982">♡ 点赞</button></div>
+        </article>
+
+        <article class="vitem">
+          <div class="idx">06</div>
+          <div>
+            <h3>雨天不出门：煮一锅汤，把窗户听成背景音</h3>
+            <p class="desc">没有台词的一期。慢火炖汤、雨点砸在防盗窗上、猫在暖气边打呼，全片 16 分钟，适合当睡前影像。</p>
+            <div class="tags"><span class="tag">治愈影像</span><span class="tag--line tag">生活方式</span><span class="muted" style="font-size:12.5px">阿豆 · 16:22 · 播放 10.1万 · 点赞 <b>8,716</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-fav="fav6">☆ 收藏</button></div>
+        </article>
+
+        <article class="vitem">
+          <div class="idx">07</div>
+          <div>
+            <h3>关于「拍得慢一点」：和三位社区创作者的深夜对谈</h3>
+            <p class="desc">人物访谈。聊为什么放弃日更、如何处理没有灵感的时段、以及影像和生活之间该保留多少距离。</p>
+            <div class="tags"><span class="tag">人物访谈</span><span class="tag--line tag">行业观察</span><span class="muted" style="font-size:12.5px">社区共创 · 38:04 · 播放 4.2万 · 点赞 <b>3,109</b></span></div>
+          </div>
+          <div class="stats"><button class="mini-btn" data-like="l7" data-base="3109">♡ 点赞</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 关键词解析长文（≥800字） ===== -->
+  <section class="section" id="insight">
+    <div class="wrap">
+      <div class="card article-card">
+        <span class="eyebrow">Deep reading</span>
+        <h2>关键词解析：为什么「小豆腐vlog」值得被长期关注</h2>
+        <p>在这一节，我们想认真解释一个看起来朴素的名字背后，究竟装着什么样的内容判断。这不是宣传语，而是品牌五年实践之后，能够落到具体做法上的说明。</p>
+
+        <h3>一、从名字开始：一个品牌如何被日常命名</h3>
+        <p>「小豆腐」最初是那只橘猫的名字。2021 年春天，阿豆在出租屋的阳台上用手机拍下第一支视频，画面里只有一只猫在啃纸箱，配了一句很随意的旁白。那支视频没有剪辑技巧，音频也偏小，但评论区里出现了很多句「我也在出租屋养猫」「这个阳台我认得」。这成为小豆腐vlog 的内容起点，也确立了品牌的第一个判断：观众愿意为「可对照的生活」停留，而不是为「被设计好的完美」停留。因此，品牌没有把名字包装成更商业的表达，而是继续使用这只猫的名字，并在后续 420 多支原创视频里，保持相同的记录距离——既不过度靠近到失去环境，也不远到只剩下风景。作为官方网站，我们把这个名字的全部由来与坚持写在页面里，是为了让每一位新来的观众先在情绪上找到落点，再去看内容本身。</p>
+
+        <h3>二、内容方法：把镜头对准「没有被安排的部分」</h3>
+        <p>很多生活类视频的难点不是拍摄，而是取舍。小豆腐vlog 的剪辑组有一套沿用至今的手册：每条片子至少保留一处失误、一处沉默、一处环境声。失误让画面不完美，沉默留出呼吸，环境声负责证明这里真的有人住。以《一人一猫的冬季早餐》为例，粥糊了底的镜头没有被剪掉，因为观众在评论里说「我昨天也糊了」。在《老城区菜市场半日》里，全片没有配乐，只留下叫卖、拖车与剁肉的声音，这支片子的完播率反而高于同期配有音乐的短片。这些数据不断验证同一件事：真实不是低成本，而是更费力的选择。为了等一段自然光，团队会在同一个窗台连续拍三天；为了保留一句真实对话，会主动放弃更紧凑的节奏。这种取舍构成了品牌的口碑基础，也让「小豆腐vlog」在生活影像这个垂直领域里拥有可以辨识的语言。</p>
+
+        <h3>三、平台与生态：让会拍的人被看见</h3>
+        <p>小豆腐vlog 从 2023 年起把一部分资源转向社区。我们开放了高清素材库、剪辑模板与选题参考表，也建立了投稿—评审—共创—分成的完整链路。目前社区里有 1,900 多位持续投稿的创作者，其中 47 位已经成长为独立栏目主理人。品牌的原则很明确：社区不是流量的蓄水池，而是内容生态的合伙人。因此我们在选题会上会邀请社区创作者旁听，在商务合作里优先推荐社区作者，在正片片尾保留共创署名。作为一个持续运营的企业内容平台，我们也不回避商业：品牌短片、栏目冠名与地方文旅合作是主要收入来源，它们被清楚地标注，并接受评论区的公开讨论。批评被保留下来，改进被写进下一季度的内容手册，这是我们认为值得信赖的长期做法。</p>
+
+        <h3>四、品质与未来：慢，但是往前走</h3>
+        <p>未来两年，小豆腐vlog 会保持每周一支正片、每月一支纪录短片的节奏，不再追求更高的更新频率。我们计划把 4K 高清素材的开放范围扩展到全部注册创作者，把品牌故事整理成可检索的年鉴，并继续在宠物、家居、地方文化三个方向深耕。我们相信品质不是一次爆发，而是长期稳定交付的结果；也相信一个生活影像品牌的真正影响力，不在于它被多少人转发，而在于有多少人在看完之后，愿意回到自己的生活里，认真吃一顿饭、好好看一眼窗外。小豆腐vlog 官方网站会持续更新企业动态、精品内容与创作者名录，欢迎你常来，也欢迎你把镜头对准自己的日子。</p>
+
+        <div class="article-note">
+          <strong>关于本页内容的说明：</strong>本页视频、作者、评论与数据均为品牌官方展示用内容，播放与点赞数据按周期更新；社区投稿经人工评审后进入共创池，所有使用素材均获授权。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 专题企划 ===== -->
+  <section class="section" id="topics" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Series &amp; projects</span>
+        <h2>专题企划：小豆腐vlog 的长期系列</h2>
+        <p>我们不做一次性热点。目前三个系列已经持续更新超过两年，每个系列都有自己的更新节奏与共创规则。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card topic hoverable">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <span class="tag tag--acc">更新中</span>
+            <span class="status">第 7 期报名中</span>
+          </div>
+          <h3>冬日慢镜挑战</h3>
+          <p style="font-size:13.8px;color:var(--ink-soft)">一年一季的社区共创企划。用一支不超过 5 分钟的短片，记录你身边最普通的一个冬日早晨。优秀作品进入官方合辑并获得高清素材授权。</p>
+          <ul>
+            <li>《六点半的公交站，有个人在吃热包子》— 社区投稿</li>
+            <li>《我家窗台的霜，化了三次》— 社区投稿</li>
+            <li>《给猫煮了一碗不放盐的汤》— 阿豆</li>
+          </ul>
+        </article>
+
+        <article class="card topic hoverable">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <span class="tag tag--acc">更新中</span>
+            <span class="status">每月 1 支</span>
+          </div>
+          <h3>两平米生活改造</h3>
+          <p style="font-size:13.8px;color:var(--ink-soft)">面向小户型租房人群的实用栏目。只做两平米以内的改造，预算 500 元内，所有材料给出购买清单与替换方案。</p>
+          <ul>
+            <li>《把阳台改成能坐下来的角落》— 阿豆</li>
+            <li>《墙面收纳：不打孔的三套方案》— 阿豆</li>
+            <li>《厨房台面只剩 60 厘米怎么办》— 社区共创</li>
+          </ul>
+        </article>
+
+        <article class="card topic hoverable">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+            <span class="tag tag--acc">已完成</span>
+            <span class="status">全 12 集</span>
+          </div>
+          <h3>一条街的十二种声音</h3>
+          <p style="font-size:13.8px;color:var(--ink-soft)">在地文化纪录系列。用一年时间走完同一条街的十二个店铺，只收录环境声，不写台本，每集 20 分钟以上。</p>
+          <ul>
+            <li>《修鞋铺：三十年的钉子和一句口头禅》</li>
+            <li>《豆腐摊：凌晨四点的第一锅豆浆》</li>
+            <li>《旧书店：他把没卖掉的书写成一本目录》</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作者矩阵 ===== -->
+  <section class="section" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Creators</span>
+        <h2>创作者名录：让专业的记录者被记住</h2>
+        <p>以下四位是小豆腐vlog 内容生态的核心创作者。点击卡片可查看他们的创作方向与合作方式。</p>
+      </div>
+
+      <div class="authors">
+        <article class="card author hoverable" data-author="阿豆">
+          <div class="author-top">
+            <div class="avatar a1" aria-hidden="true">豆</div>
+            <div>
+              <h3>阿豆</h3>
+              <div class="role">品牌主理人 / 生活记录</div>
+            </div>
+          </div>
+          <p class="bio">小豆腐vlog 的发起人，负责主要出镜与选题。擅长从最平常的一餐一饭里找到可看的细节，坚持保留真实失误与环境声，是「慢一点拍」这条内容原则的提出者。</p>
+          <div class="nums"><span>作品 <b>248</b></span><span>关注 <b>52.6万</b></span></div>
+        </article>
+
+        <article class="card author hoverable" data-author="林小满">
+          <div class="author-top">
+            <div class="avatar a2" aria-hidden="true">满</div>
+            <div>
+              <h3>林小满</h3>
+              <div class="role">食物影像 / 烹饪教程</div>
+            </div>
+          </div>
+          <p class="bio">原本是餐厅冷菜师傅，2023 年通过社区投稿被邀请成为栏目主理人。擅长拍手部特写与火候变化，课程里几乎不给标准答案，而是解释为什么这样做会更好吃。</p>
+          <div class="nums"><span>作品 <b>63</b></span><span>关注 <b>18.2万</b></span></div>
+        </article>
+
+        <article class="card author hoverable" data-author="周砚">
+          <div class="author-top">
+            <div class="avatar a3" aria-hidden="true">砚</div>
+            <div>
+              <h3>周砚</h3>
+              <div class="role">城市纪录 / 环境声采集</div>
+            </div>
+          </div>
+          <p class="bio">纪录片剪辑出身，负责《一条街的十二种声音》全部收音与结构。他相信噪音是城市的证词，拍片时习惯先关掉旁白，让街道自己说话。</p>
+          <div class="nums"><span>作品 <b>41</b></span><span>关注 <b>9.7万</b></span></div>
+        </article>
+
+        <article class="card author hoverable" data-author="孟舟">
+          <div class="author-top">
+            <div class="avatar a5" aria-hidden="true">舟</div>
+            <div>
+              <h3>孟舟</h3>
+              <div class="role">家居改造 / 实用技巧</div>
+            </div>
+          </div>
+          <p class="bio">室内设计从业者，主讲「两平米生活改造」。所有方案必须先在出租屋实测三个月，能省钱的方案优先，被社区观众称为最不爱劝人买东西的设计师。</p>
+          <div class="nums"><span>作品 <b>58</b></span><span>关注 <b>21.4万</b></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 图文索引 ===== -->
+  <section class="section section--tight" id="index" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head kicker-line">
+        <div>
+          <span class="eyebrow">Visual index</span>
+          <h2>图文索引：小豆腐vlog 的近期画面</h2>
+        </div>
+        <span class="tag tag--line">每两周更新一次</span>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card index-card hoverable">
+          <div class="pic">
+            <svg viewBox="0 0 400 225" role="img" aria-label="图文索引配图：窗台上的香草盆栽与洒进来的午后光">
+              <rect width="400" height="225" fill="#eef5ec"/>
+              <rect y="150" width="400" height="75" fill="#d6c3a5"/>
+              <rect x="46" y="70" width="120" height="86" rx="6" fill="#fff" opacity=".8" stroke="#bcd2c2" stroke-width="3"/>
+              <line x1="106" y1="70" x2="106" y2="156" stroke="#bcd2c2" stroke-width="3"/>
+              <path d="M60 156 l30 -46 l30 46z" fill="#8db894"/>
+              <path d="M130 156 l24 -38 l26 38z" fill="#6d9e77"/>
+              <ellipse cx="76" cy="160" rx="26" ry="8" fill="#b98f66"/>
+              <ellipse cx="282" cy="164" rx="34" ry="9" fill="#b98f66"/>
+              <path d="M262 160 q-6 -40 20 -52 q26 12 20 52z" fill="#7fae87"/>
+              <circle cx="330" cy="52" r="30" fill="#f7e2b8" opacity=".9"/>
+            </svg>
+          </div>
+          <div class="txt">
+            <span class="tag">家居收纳</span>
+            <h3>香草角的第四个季节：光与水的重新分配</h3>
+            <p>冬天日照角度变化，我们重排了三个花盆的位置，做了对照记录。</p>
+          </div>
+        </article>
+
+        <article class="card index-card hoverable">
+          <div class="pic">
+            <svg viewBox="0 0 400 225" role="img" aria-label="图文索引配图：黄昏时分的旧街巷口与一辆卖豆腐的三轮车">
+              <rect width="400" height="225" fill="#f3e2cf"/>
+              <rect y="152" width="400" height="73" fill="#bda084"/>
+              <rect x="24" y="60" width="112" height="92" fill="#dcc6ab"/>
+              <rect x="150" y="82" width="86" height="70" fill="#cfb497"/>
+              <rect x="262" y="48" width="112" height="104" fill="#e3ceb4"/>
+              <rect x="30" y="78" width="22" height="26" fill="#f7edda"/>
+              <rect x="62" y="78" width="22" height="26" fill="#f7edda"/>
+              <rect x="272" y="66" width="24" height="28" fill="#f7edda"/>
+              <circle cx="212" cy="52" r="24" fill="#f6c37e" opacity=".9"/>
+              <rect x="120" y="140" width="76" height="30" rx="4" fill="#8f9aa4"/>
+              <circle cx="132" cy="178" r="12" fill="#5b6672"/>
+              <circle cx="186" cy="178" r="12" fill="#5b6672"/>
+              <rect x="130" y="126" width="56" height="14" rx="4" fill="#f5f1e8"/>
+              <circle cx="216" cy="150" r="10" fill="#e4a05c"/>
+            </svg>
+          </div>
+          <div class="txt">
+            <span class="tag">在地文化</span>
+            <h3>街口那辆三轮车：卖了二十六年的手工豆腐</h3>
+            <p>取景花絮与三段没有被放进正片的对话，关于手艺与守摊。</p>
+          </div>
+        </article>
+
+        <article class="card index-card hoverable">
+          <div class="pic">
+            <svg viewBox="0 0 400 225" role="img" aria-label="图文索引配图：剪辑台上多轨时间线与一台显示波形的小屏幕">
+              <rect width="400" height="225" fill="#e7edf5"/>
+              <rect x="36" y="42" width="238" height="140" rx="8" fill="#22394f"/>
+              <rect x="52" y="64" width="206" height="12" rx="6" fill="#4a7ba8"/>
+              <rect x="52" y="86" width="150" height="10" rx="5" fill="#8fb4d4"/>
+              <rect x="52" y="106" width="182" height="10" rx="5" fill="#e08a3c"/>
+              <rect x="52" y="126" width="120" height="10" rx="5" fill="#8fb4d4"/>
+              <rect x="52" y="146" width="170" height="10" rx="5" fill="#4a7ba8"/>
+              <rect x="292" y="70" width="86" height="86" rx="8" fill="#fdfefe" stroke="#c6d7e6" stroke-width="3"/>
+              <path d="M302 132 q10 -34 18 -12 t18 -22 t18 26 t16 -14" stroke="#2f4f74" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="txt">
+            <span class="tag">创作幕后</span>
+            <h3>一支片子的九个步骤：从选题表到最终导出</h3>
+            <p>完整公开拍摄清单、补光与配乐逻辑，含三次重拍的教训。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 社区口碑 ===== -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community voices</span>
+        <h2>社区口碑：来自观众的六条短评</h2>
+        <p>我们定期整理评论区里被点赞最多的留言，它们比任何宣传语都更接近真实的观看体验。</p>
+      </div>
+
+      <div class="quote-grid">
+        <article class="card quote">
+          <div class="stars" aria-label="五星">★★★★★</div>
+          <p>「我一边加班一边放着这期，粥的声音响起来的时候忽然想回家。不是煽情，就是很具体的那种想。」</p>
+          <div class="who"><span class="av" style="background:#2f4f74" aria-hidden="true">林</span><div><div class="nm">林间有风</div><div class="dt">关注 2 年 · 11月26日</div></div></div>
+        </article>
+
+        <article class="card quote">
+          <div class="stars" aria-label="四星半">★★★★☆</div>
+          <p>「阳台改造这期是我见过最不劝人买东西的。给了三种预算方案，还写了哪步最容易翻车，实诚。」</p>
+          <div class="who"><span class="av" style="background:#d0762d" aria-hidden="true">陈</span><div><div class="nm">陈小满</div><div class="dt">关注 1 年 · 11月24日</div></div></div>
+        </article>
+
+        <article class="card quote">
+          <div class="stars" aria-label="五星">★★★★★</div>
+          <p>「菜市场那支长片没有任何配乐，我居然一分不落地看完了。阿姨们说话的节奏真好听，希望还有续集。」</p>
+          <div class="who"><span class="av" style="background:#3f7d62" aria-hidden="true">周</span><div><div class="nm">周周不吃香菜</div><div class="dt">关注 3 年 · 11月22日</div></div></div>
+        </article>
+
+        <article class="card quote">
+          <div class="stars" aria-label="四星">★★★★☆</div>
+          <p>「作为同行想说，把失误留在成片里需要勇气，也需要剪辑功底。这支片子的声音处理非常克制，值得学习。」</p>
+          <div class="who"><span class="av" style="background:#6b4c9a" aria-hidden="true">邵</span><div><div class="nm">邵一鸣</div><div class="dt">创作者 · 11月20日</div></div></div>
+        </article>
+
+        <article class="card quote">
+          <div class="stars" aria-label="五星">★★★★★</div>
+          <p>「跟着做了清单里的香草土，薄荷活下来了！第二次来这个小豆腐vlog 官网找清单，希望能出打印版。」</p>
+          <div class="who"><span class="av" style="background:#a64563" aria-hidden="true">方</span><div><div class="nm">方糖要早睡</div><div class="dt">关注 8 个月 · 11月18日</div></div></div>
+        </article>
+
+        <article class="card quote">
+          <div class="stars" aria-label="四星半">★★★★☆</div>
+          <p>「投稿后被编辑认真回复了两版修改意见，虽然没进正片，但这件事让我愿意继续拍。社区里的反馈是有温度的。」</p>
+          <div class="who"><span class="av" style="background:#4b6376" aria-hidden="true">许</span><div><div class="nm">许星野</div><div class="dt">社区创作者 · 11月15日</div></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 企业动态 + 合作品牌 ===== -->
+  <section class="section section--tight" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap grid" style="gap:34px">
+      <div class="kicker-line">
+        <div class="sec-head" style="margin-bottom:0">
+          <span class="eyebrow">Brand news</span>
+          <h2>企业动态与官方发布</h2>
+        </div>
+        <button class="btn btn--ghost" data-open="reportModal">反馈与建议</button>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <ul class="news">
+          <li>
+            <time>2026-11-28</time>
+            <div>
+              <b>《一人一猫的冬季早餐》正片与 4K 高清下载包上线</b>
+              <p>正片时长 18 分 42 秒，同步开放静音版素材，供社区创作者二次创作。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-20</time>
+            <div>
+              <b>第七期「冬日慢镜挑战」报名开启，投稿截止 12 月 20 日</b>
+              <p>本届新增合辑放映单元，入选作品将获得官方推荐位与素材授权。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-12</time>
+            <div>
+              <b>创作者扶持计划第二轮名单公示，新增 18 位创作者</b>
+              <p>扶持内容包括设备借用、剪辑指导与季度分成，公示期为七天。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-10-30</time>
+            <div>
+              <b>品牌内容手册 v4.2 发布：明确广告标注与素材授权条款</b>
+              <p>本次修订强化了合作内容的显著标注要求，并开放三年历史素材的检索。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-10-08</time>
+            <div>
+              <b>小豆腐vlog 与本地文旅局签约，共建在地文化影像档案</b>
+              <p>首批合作覆盖十二条老街，内容将纳入地区文化档案长期保存。</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="grid" style="gap:16px">
+          <div class="card hoverable" style="padding:22px 24px">
+            <h3 style="font-size:16.5px">合作品牌与伙伴</h3>
+            <p style="margin-top:9px;font-size:13.8px;color:var(--ink-soft)">我们只与愿意接受公开讨论的品牌合作。所有合作内容均在片头与简介中标注。</p>
+          </div>
+          <div class="partners">
+            <div class="partner"><span aria-hidden="true"></span>溪山家居</div>
+            <div class="partner"><span aria-hidden="true"></span>半日厨具</div>
+            <div class="partner"><span aria-hidden="true"></span>毛球宠物粮</div>
+            <div class="partner"><span aria-hidden="true"></span>南城文旅</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Help center</span>
+        <h2>FAQ：关于小豆腐vlog官网的常见问题</h2>
+        <p>投稿、授权、合作与观看相关的六个高频问题，点击展开查看解答。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>如何向小豆腐vlog 官方投稿？</summary>
+          <p>点击页面任一「我要投稿」按钮填写表单，附上作品链接或 2 分钟以内的样片。内容组会在 7 个工作日内回复，通过初审的作品会收到一版具体修改意见。投稿不收取任何费用，也不要求独家。</p>
+        </details>
+        <details>
+          <summary>官网视频可以下载或二次创作吗？</summary>
+          <p>正片默认提供在线高清播放；标注「开放素材」的短片可下载静音版用于二次创作，需在简介中标注来源与作品名。未标注的商业项目素材不开放下载，可来信申请授权。</p>
+        </details>
+        <details>
+          <summary>品牌合作一般包含哪些形式？</summary>
+          <p>有三种：单支品牌短片、系列栏目冠名、与社区创作者的三方共创。我们会在合作前提供内容方向说明与历史数据，合作内容必须显著标注，且不参与自然推荐排序。</p>
+        </details>
+        <details>
+          <summary>为什么部分视频保留明显的失误镜头？</summary>
+          <p>这是品牌的内容原则之一：保留至少一处失误、一处沉默、一处环境声。它让画面更接近真实生活，也让观众更容易把影像与自己的经验对照起来。</p>
+        </details>
+        <details>
+          <summary>社区投稿的版权归属如何约定？</summary>
+          <p>作品版权始终归创作者所有。品牌仅在获得书面许可的范围内使用，用于合辑、放映与官方渠道展示，并按约定分成。创作者可随时申请下架。</p>
+        </details>
+        <details>
+          <summary>如何申请无障碍字幕或文字稿？</summary>
+          <p>正片上线后 72 小时内会补齐字幕；如需要完整文字稿，可通过反馈入口留言，说明具体片名，我们会以邮件形式提供，通常 3 个工作日内完成。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 投稿入口 ===== -->
+  <section class="section section--tight" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的日子拍下来，交给小豆腐vlog 的社区</h2>
+          <p>第 7 期「冬日慢镜挑战」正在报名，欢迎上传你的短片，也欢迎企业与我们探讨品牌影像合作。所有投稿均由真人评审，给出可执行的修改建议。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <button class="btn btn--acc" data-open="submitModal">立即投稿报名</button>
+          <a class="btn btn--ghost" href="#creators" style="background:transparent;color:#eaf2fa;border-color:#5f82a5">查看创作者名录</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true">豆</span>
+          <b>小豆腐vlog</b>
+        </div>
+        <p>小豆腐vlog 官方网站，原创生活影像品牌。一人一猫，持续记录普通日子的真实质地。所有内容正版高清、官方发布。</p>
+        <p style="margin-top:10px">合作邮箱：hello@xiaodoufu-vlog.example<br>投稿通道：本站「我要投稿」表单，7 个工作日内回复</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#index">图文索引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#creators">创作者名录</a></li>
+          <li><a href="#voices">社区口碑</a></li>
+          <li><a href="#submit">投稿与报名</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">素材授权说明</a></li>
+          <li><a href="#submit">商务合作</a></li>
+          <li><a href="#hero">回到首屏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2021–2026 小豆腐vlog 官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容备案：文创影像字 2026-0417 号 · 广播电视节目制作经营许可</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="commentTitle">写一条评论</h3>
+    <p>评论会展示在社区口碑区，由真人维护。请尽量具体，我们更想看到你自己的生活细节。</p>
+    <label for="cName">昵称</label>
+    <input id="cName" type="text" placeholder="例如：南窗边的猫">
+    <label for="cBody">评论内容</label>
+    <textarea id="cBody" rows="4" placeholder="看完这期想起……"></textarea>
+    <button class="btn btn--primary send" id="sendComment">提交评论</button>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿 / 报名</h3>
+    <p>第七期「冬日慢镜挑战」正在报名，投稿截止 2026 年 12 月 20 日。提交后 7 个工作日内会有编辑联系你。</p>
+    <label for="sName">你的昵称</label>
+    <input id="sName" type="text" placeholder="社区昵称">
+    <label for="sLink">作品链接或说明</label>
+    <textarea id="sLink" rows="4" placeholder="作品主题、时长、拍摄设备，或直接留下链接"></textarea>
+    <button class="btn btn--acc send" id="sendSubmit">提交投稿</button>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈与建议</h3>
+    <p>包括内容纠错、字幕申请、无障碍需求与版权问题。我们会在 3 个工作日内处理，并在企业动态中公示共性问题。</p>
+    <label for="rBody">反馈内容</label>
+    <textarea id="rBody" rows="4" placeholder="请描述具体片名或页面位置"></textarea>
+    <button class="btn btn--primary send" id="sendReport">发送反馈</button>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者信息</h3>
+    <p id="authorBody">加载中……</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.createElement('div');
+  searchFeedback.className = 'search-feedback';
+  searchFeedback.id = 'searchFeedback';
+  document.querySelector('.hero .wrap').insertBefore(searchFeedback, document.querySelector('.hero .wrap').firstChild);
+
+  var searchIndex = [
+    {t:'一人一猫的冬季早餐', k:'冬季早餐 美食烹饪 日常记录'},
+    {t:'阳台改造第三年：香草角', k:'家居收纳 实用技巧 香草'},
+    {t:'豆腐的一天', k:'萌宠日常 治愈影像 猫'},
+    {t:'老城区菜市场半日', k:'城市探索 在地文化 菜市场'},
+    {t:'从选题表到最终导出', k:'创作幕后 教程干货 剪辑'},
+    {t:'雨天不出门：煮一锅汤', k:'治愈影像 生活方式 雨'},
+    {t:'拍得慢一点：深夜对谈', k:'人物访谈 行业观察'},
+    {t:'冬日慢镜挑战', k:'专题 企划 报名'},
+    {t:'两平米生活改造', k:'专题 家居 预算'},
+    {t:'阿豆', k:'作者 创作者 主理人'},
+    {t:'林小满', k:'作者 创作者 食物影像'},
+    {t:'投稿与报名', k:'投稿 报名 合作'}
+  ];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchFeedback.textContent = '请输入关键词，例如「早餐」「香草」「投稿」，可在本页快速定位内容。';
+      searchFeedback.classList.add('show');
+      return;
+    }
+    var hits = searchIndex.filter(function(item){
+      return item.t.indexOf(q) > -1 || item.k.indexOf(q) > -1;
+    });
+    if(hits.length){
+      searchFeedback.textContent = '找到 ' + hits.length + ' 条相关内容：' + hits.slice(0,3).map(function(i){return '《'+i.t+'》';}).join('、') + '。可点击下方精品内容查看。';
+    }else{
+      searchFeedback.textContent = '暂未匹配到「' + q + '」的内容，可尝试更短的词，或通过反馈入口告诉我们你希望看到什么。';
+    }
+    searchFeedback.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 / 收藏 */
+  function bindLikeButtons(){
+    document.querySelectorAll('[data-like]').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      var base = parseInt(btn.dataset.base || '0', 10);
+      var on = false;
+      btn.addEventListener('click', function(){
+        on = !on;
+        var n = on ? base + 1 : base;
+        btn.textContent = (on ? '♥ 已赞 ' : '♡ 点赞 ') + n.toLocaleString();
+        btn.classList.toggle('on', on);
+        toast(on ? '已点赞 · 感谢你的回应' : '已取消点赞');
+      });
+    });
+    document.querySelectorAll('[data-fav]').forEach(function(btn){
+      if(btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      var on = false;
+      btn.addEventListener('click', function(){
+        on = !on;
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        btn.classList.toggle('on', on);
+        toast(on ? '已加入收藏 · 可在个人中心查看' : '已取消收藏');
+      });
+    });
+  }
+  bindLikeButtons();
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ toast('复制失败，请手动选择文本'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast(okMsg); }catch(err){ toast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('[data-copy]');
+    if(c){
+      var t = c.getAttribute('data-copy');
+      copyText(t + ' — 来自小豆腐vlog官方网站', '链接信息已复制，欢迎分享给同好');
+    }
+  });
+
+  /* 弹窗系统 */
+  var masks = document.querySelectorAll('.modal-mask');
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+  }
+  function closeAll(){
+    masks.forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute('data-open'));
+      return;
+    }
+    var closer = e.target.closest('[data-close]');
+    if(closer){ closeAll(); return; }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      closeAll();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAll();
+  });
+
+  /* 作者信息弹窗 */
+  var authorData = {
+    '阿豆':'小豆腐vlog 品牌主理人，负责主要出镜与选题方向。2021 年开始用手机记录出租屋日常，提出「保留失误、沉默与环境声」的内容原则。代表作品《一人一猫的冬季早餐》《豆腐的一天》。合作方向：生活记录、品牌故事、地方文化纪录。',
+    '林小满':'食物影像创作者，原餐厅冷菜师傅。2023 年通过社区投稿被邀请成为栏目主理人，擅长手部特写与火候变化。代表作品《粥的十二种火候》《家宴之前的六小时》。合作方向：烹饪教程、食品品牌共创。',
+    '周砚':'城市纪录创作者，纪录片剪辑出身。负责《一条街的十二种声音》全部收音与结构设计，坚持不写台本、只收环境声。代表作品《豆腐摊：凌晨四点的第一锅豆浆》。合作方向：在地文化纪录、城市影像档案。',
+    '孟舟':'家居改造栏目主理人。室内设计从业者，所有方案先在出租屋实测三个月，预算 500 元以内的方案优先。代表作品《把阳台改成能坐下来的角落》《不打孔的三套方案》。合作方向：家居品牌、租房人群实用内容。'
+  };
+  document.querySelectorAll('[data-author]').forEach(function(card){
+    card.addEventListener('click', function(){
+      var name = card.getAttribute('data-author');
+      document.getElementById('authorTitle').textContent = name + ' · 创作者档案';
+      document.getElementById('authorBody').textContent = authorData[name] || '暂无更多信息。';
+      openModal('authorModal');
+    });
+  });
+
+  /* 表单提交 */
+  document.getElementById('sendComment').addEventListener('click', function(){
+    var n = document.getElementById('cName').value.trim();
+    var b = document.getElementById('cBody').value.trim();
+    if(!b){ toast('请先写一点评论内容'); return; }
+    toast('评论已提交，经审核后展示' + (n ? '（' + n + '）' : ''));
+    document.getElementById('cBody').value = '';
+    closeAll();
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var l = document.getElementById('sLink').value.trim();
+    if(!l){ toast('请填写作品链接或说明'); return; }
+    toast('投稿已提交，编辑将在 7 个工作日内联系你');
+    document.getElementById('sLink').value = '';
+    closeAll();
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var r = document.getElementById('rBody').value.trim();
+    if(!r){ toast('请描述具体问题'); return; }
+    toast('反馈已收到，3 个工作日内处理');
+    document.getElementById('rBody').value = '';
+    closeAll();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数字滚动（首屏数据一次） */
+  var statsNums = document.querySelectorAll('.hero-stats .num');
+  var statsAnimated = false;
+  function animateStats(){
+    if(statsAnimated) return;
+    statsAnimated = true;
+    statsNums.forEach(function(el){
+      var raw = el.textContent;
+      if(raw.indexOf('420') === 0){
+        var v = 0;
+        var timer = setInterval(function(){
+          v += 14;
+          if(v >= 420){ v = 420; clearInterval(timer); }
+          el.textContent = v + '+';
+        }, 16);
+      }
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateStats(); io.disconnect(); }
+      });
+    }, {threshold:.4});
+    var hs = document.querySelector('.hero-stats');
+    if(hs) io.observe(hs);
+  }else{
+    animateStats();
+  }
+
+  /* 标签筛选：点击标签时高亮相关视频条目 */
+  document.querySelectorAll('.vitem .tag').forEach(function(tag){
+    tag.style.cursor = 'pointer';
+    tag.addEventListener('click', function(e){
+      e.stopPropagation();
+      var kw = tag.textContent.trim();
+      var matched = 0;
+      document.querySelectorAll('.vitem').forEach(function(item){
+        var hit = item.textContent.indexOf(kw) > -1;
+        item.style.background = hit ? '#f2f8fd' : '';
+        if(hit) matched++;
+      });
+      toast('按标签「' + kw + '」筛选，共 ' + matched + ' 条内容');
+    });
+  });
+
+})();
+</script>
+</body>
+  </html>
